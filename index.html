@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0xturq - Bitcoin Puzzle Quest Progress</title>
+<meta name="description" content="Public progress log for the Bitcoin Puzzle Quest: five exposed-pubkey puzzles and a free #71 scanner. No private keys, ever.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #eaf6f8; min-height: 100vh; }
+  .bg-video { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+  .bg-shade { position: fixed; inset: 0; background: rgba(4, 32, 40, 0.62); z-index: -1; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; margin-bottom: 8px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 12px; }
+  p { line-height: 1.6; margin-bottom: 12px; }
+  .card { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 18px 20px; backdrop-filter: blur(6px); }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid rgba(255,255,255,0.15); }
+  .big { font-size: 1.6rem; font-weight: 700; }
+  footer { margin-top: 40px; font-size: 0.9rem; opacity: 0.85; }
+  a { color: #7fe3f0; }
+</style>
+</head>
+<body>
+<video class="bg-video" autoplay muted loop playsinline src="background.mp4"></video>
+<div class="bg-shade"></div>
+<main>
+  <h1>0xturq - Bitcoin Puzzle Quest</h1>
+  <p>Public progress log. The Bitcoin Puzzle Quest began 2015-01-15.
+  As of 2026-12-24: <strong>83 puzzles solved, 77 unsolved, 903 BTC remaining.</strong></p>
+  <h2>Tracked targets</h2>
+  <div class="card">
+    <table>
+      <tr><th>Puzzle</th><th>Reward</th><th>Key range</th><th>Status</th></tr>
+      <tr><td>#140</td><td>14.0 BTC</td><td>140-bit</td><td>Unsolved</td></tr>
+      <tr><td>#145</td><td>14.5 BTC</td><td>145-bit</td><td>Unsolved</td></tr>
+      <tr><td>#150</td><td>15.0 BTC</td><td>150-bit</td><td>Unsolved</td></tr>
+      <tr><td>#155</td><td>15.5 BTC</td><td>155-bit</td><td>Unsolved</td></tr>
+      <tr><td>#160</td><td>16.0 BTC</td><td>160-bit</td><td>Unsolved</td></tr>
+      <tr><td>#71</td><td>7.1 BTC</td><td>71-bit</td><td>Unsolved, free CPU scan running</td></tr>
+    </table>
+    <p style="margin-top:12px">The five high targets have exposed public keys and would need GPU Kangaroo-class search at serious scale; they are tracked, not actively ground on free hardware. Expected work for #140 alone is on the order of hundreds of thousands of years on a free-tier GPU. No pattern shortcut has been found in the 83 solved keys.</p>
+  </div>
+  <h2>Puzzle #71 free scanner</h2>
+  <div class="card">
+    <p class="big">224,202,072,064 keys scanned</p>
+    <p>Snapshot 2026-12-24 00:15 GMT+7, about 584,000 keys/second, 0 matches.</p>
+    <p>Honest odds: this is a free lottery ticket, not a solve plan. A full scan of the #71 range at the original single-thread speed would take roughly 85 million years. The scanner runs because it costs nothing and the progress is documented.</p>
+  </div>
+  <h2>Rules of this page</h2>
+  <div class="card">
+    <p>No private key, seed phrase, or solution detail is ever published here, before or after any claim. If a puzzle is ever solved, this page shows only: <strong>SOLVED - puzzle number, date, number of operations scanned.</strong></p>
+  </div>
+  <footer>Built by turq.muse for Turq. Times in GMT+7. Everything free, no purchase.</footer>
+</main>
+</body>
+</html>
